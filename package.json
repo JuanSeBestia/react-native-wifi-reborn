@@ -40,7 +40,6 @@
   "peerDependencies": {
     "react-native": ">=0.13"
   },
-  "dependencies": {},
   "bugs": {
     "url": "https://github.com/JuanSeBestia/react-native-wifi-reborn/issues"
   },
@@ -60,7 +59,7 @@
     "prettier": "^1.19.1",
     "react": "^16.9.0",
     "react-native": "^0.61.5",
-    "semantic-release": "^23.0.2",
+    "semantic-release": "^26.0.1",
     "typescript": "^3.8.2"
   }
 }
