@@ -1,3 +1,9 @@
+# [4.14.0](https://github.com/JuanSeBestia/react-native-wifi-reborn/compare/v4.13.7...v4.14.0) (2026-11-30)
+
+### Features
+
+* Added failed connection time elapsed reporting for iOS ([#454](https://github.com/JuanSeBestia/react-native-wifi-reborn/issues/454)) ([f683948](https://github.com/JuanSeBestia/react-native-wifi-reborn/commit/f6839487b44a2bd16a837fb15fdb402fa493812b))
+
 ## [4.13.6](https://github.com/JuanSeBestia/react-native-wifi-reborn/compare/v4.13.5...v4.13.6) (2025-06-25)
 
 
