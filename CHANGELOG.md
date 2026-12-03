@@ -1,3 +1,9 @@
+## [4.14.1](https://github.com/JuanSeBestia/react-native-wifi-reborn/compare/v4.14.0...v4.14.1) (2026-12-03)
+
+### Bug Fixes
+
+* **ios:** close the SSID polling message send with a bracket ([#458](https://github.com/JuanSeBestia/react-native-wifi-reborn/issues/458)) ([48f944f](https://github.com/JuanSeBestia/react-native-wifi-reborn/commit/48f944f16c314fd640774a4be2a8f6ac7cc8e3e0)), closes [#457](https://github.com/JuanSeBestia/react-native-wifi-reborn/issues/457)
+
 # [4.14.0](https://github.com/JuanSeBestia/react-native-wifi-reborn/compare/v4.13.7...v4.14.0) (2026-11-30)
 
 ### Features
