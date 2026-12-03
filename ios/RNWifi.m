@@ -311,7 +311,7 @@ RCT_EXPORT_METHOD(connectToProtectedSSIDOnce:(NSString*)ssid
                                                 reject([ConnectError code:UnableToConnect], [NSString stringWithFormat:@"%@/%@ (elapsed: %@)", @"Unable to connect to ", ssid, elapsed], nil);
                                             }
                                         });
-                                    });
+                                    }];
                                 });
                             });
 
